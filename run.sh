@@ -28,7 +28,7 @@ if [ "${WEBUI_ENABLED:-true}" = "true" ]; then
         _WEBUI_ARGS+=("--host" "${WEBUI_HOST}")
     fi
 
-    python -u /app/webui/webui.py "${_WEBUI_ARGS[@]}" "$" &
+    python -u /app/webui/webui.py "${_WEBUI_ARGS[@]}" "$@" &
 fi
 
 while true; do
